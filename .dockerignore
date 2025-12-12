@@ -1,0 +1,6 @@
+test-users.sh
+*.md
+.git
+.gitignore
+*.log
+
